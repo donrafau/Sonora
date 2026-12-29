@@ -16,7 +16,9 @@
 
 <p align="center">macOS 26 lub nowszy · Apple Silicon · Polski i angielski · 11,9 MiB</p>
 
-<p align="center"><a href="TESTY.md">Wersja testowa 1.7.0</a> · 1000X THE COLLEXION, WH-1000XM5 i WH-1000XM4</p>
+<p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/v1.7.0">Mac: wersja testowa 1.7.0</a> · <a href="TESTY.md">Instrukcja testów</a> · 1000X THE COLLEXION, WH-1000XM5 i WH-1000XM4</p>
+
+<p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.2"><strong>Windows 11 x64 · wersja testowa 1.1.0-preview.2 ↓</strong></a><br>Bez podpisu · oczekuje na testy na Windows i fizycznych słuchawkach</p>
 
 <p align="center">
   Sonora współpracuje z <a href="https://github.com/donrafau/Fala/blob/main/README.pl.md"><strong>Falą</strong></a> · <a href="PORADNIK.md#fala">Jak połączyć aplikacje</a><br>
@@ -37,7 +39,7 @@ Trzy nowe profile są **eksperymentalne**. Sprawdziliśmy je w symulacji i na po
 
 ## Plany rozwoju
 
-[Windows 11 x64 · 1.1.0-preview.1](https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.1) jest już dostępna jako osobne wydanie testowe (portable ZIP i instalator EXE, changelog, instrukcja pierwszego uruchomienia, formularz feedbacku PL/EN oraz sumy SHA-256). Profile WH-1000XX, XM5 i XM4 są eksperymentalne; wszystkie cztery modele, także XM6, wymagają fizycznych prób na Windows. Aplikacja i instalator nie mają podpisu Authenticode. Nie wyłączaj zabezpieczeń systemowych. Stabilna wersja macOS 1.6.1 i testowa 1.7.0 pozostają bez zmian. Poniższe instrukcje dla Maca nie dotyczą Windows.
+[Windows 11 x64 · 1.1.0-preview.2](https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.2) to osobne wydanie testowe z przeprojektowanym interfejsem (portable ZIP i instalator EXE, changelog, instrukcja pierwszego uruchomienia, formularz feedbacku PL/EN, licencje oraz sumy SHA-256). Nowy wygląd pozwala też dodać lokalne zdjęcie słuchawek. Profile WH-1000XX, XM5 i XM4 są eksperymentalne; wszystkie cztery modele, także XM6, wymagają fizycznych prób na Windows. Aplikacja i instalator nie mają podpisu Authenticode. Nie wyłączaj zabezpieczeń systemowych. Stabilna wersja macOS 1.6.1 i testowa 1.7.0 pozostają bez zmian. Poniższe instrukcje dla Maca nie dotyczą Windows.
 
 ## Pierwsze uruchomienie
 
@@ -83,7 +85,7 @@ Obie aplikacje działają też osobno. [Pobierz Falę](https://github.com/donraf
 ## Pobieranie i pomoc
 
 - [Sonora 1.6.1 · kompilacja 13](https://github.com/donrafau/Sonora/releases/tag/v1.6.1) · [Suma kontrolna SHA-256](https://github.com/donrafau/Sonora/releases/download/v1.6.1/SHA256SUMS.txt) · [Zgłoś problem](https://github.com/donrafau/Sonora/issues/new/choose)
-- To repozytorium zawiera gotową aplikację i dokumentację. Archiwa **Source code**, które GitHub dodaje automatycznie, zawierają dokumentację i zrzuty ekranu. Do instalacji wybierz **DMG** w sekcji Releases.
+- To repozytorium zawiera gotową aplikację i dokumentację. Archiwa **Source code**, które GitHub dodaje automatycznie, zawierają dokumentację i zrzuty ekranu. Na Maca wybierz **DMG**, a do testowania Windows — **ZIP** lub **EXE** w sekcji Releases.
 - Zgłoszenie możesz napisać po polsku lub angielsku. Przed publikacją usuń ze zrzutów nazwy prywatnych urządzeń, tytuły nagrań i adresy Bluetooth.
 
 Sonora to niezależny projekt. Sony i Apple nie są jego wydawcami. Nazwy i znaki towarowe należą do ich właścicieli. [Materiały i podziękowania](SECURITY.md#credits)
