@@ -37,7 +37,7 @@ Trzy nowe profile są **eksperymentalne**. Sprawdziliśmy je w symulacji i na po
 
 ## Plany rozwoju
 
-Planujemy wydać Sonorę na **Windows 11** i dodać obsługę **kolejnych modeli słuchawek Sony**. Stabilna Sonora 1.6.1 obsługuje WH-1000XM6 na Macu.
+[Windows 11 x64 · 1.1.0-preview.1](https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.1) jest już dostępna jako osobne wydanie testowe (portable ZIP i instalator EXE, changelog, instrukcja pierwszego uruchomienia, formularz feedbacku PL/EN oraz sumy SHA-256). Profile WH-1000XX, XM5 i XM4 są eksperymentalne; wszystkie cztery modele, także XM6, wymagają fizycznych prób na Windows. Aplikacja i instalator nie mają podpisu Authenticode. Nie wyłączaj zabezpieczeń systemowych. Stabilna wersja macOS 1.6.1 i testowa 1.7.0 pozostają bez zmian. Poniższe instrukcje dla Maca nie dotyczą Windows.
 
 ## Pierwsze uruchomienie
 
