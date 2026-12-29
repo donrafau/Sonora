@@ -1,0 +1,68 @@
+<p align="center">
+  <img src="media/sonora.png" width="104" alt="Sonora app icon">
+</p>
+
+<h1 align="center">Sonora for Sony WH-1000XM6</h1>
+
+<p align="center">
+  <strong>Control your Sony headphones from the macOS menu bar.</strong><br>
+  Steruj słuchawkami Sony WH-1000XM6 z paska menu na Macu.
+</p>
+
+<p align="center">
+  <a href="https://github.com/donrafau/Sonora/releases/download/v1.6.1/Sonora-1.6.1-arm64.dmg"><strong>Download Sonora 1.6.1 for Mac ↓</strong></a> ·
+  <a href="INSTALL.md">Installation guide</a> ·
+  <a href="README.pl.md"><strong>Po polsku</strong></a> ·
+  <a href="INSTALACJA.md">Jak zainstalować</a>
+</p>
+
+<p align="center">macOS 26+ · Apple silicon · English &amp; Polish · 11.9 MiB</p>
+
+![Sonora for Mac showing Sony WH-1000XM6 battery, AAC codec, Ambient Sound, Focus on Voice, Cinema and DSEE Extreme](media/sound.png)
+
+**Sonora** is an independent Mac app for the Sony WH-1000XM6 over-ear headphones. Switch from noise cancelling to Ambient Sound, adjust the equalizer or pin a Bluetooth source without reaching for your phone. The app reads settings directly from the headphones, works locally and requires no account.
+
+**Po polsku** · Sonora to aplikacja na macOS do obsługi słuchawek Sony WH-1000XM6. Zmienisz redukcję hałasu ANC, tryb otoczenia, korektor i źródło dźwięku bez sięgania po telefon. [Opis po polsku](README.pl.md) · [Instalacja krok po kroku](INSTALACJA.md)
+
+## Get started
+
+1. Open **Apple menu → About This Mac**. You need an Apple M-series chip, macOS 26 or later and the **WH-1000XM6**. Tested with headphone firmware 3.1.5.
+2. Download [Sonora-1.6.1-arm64.dmg](https://github.com/donrafau/Sonora/releases/download/v1.6.1/Sonora-1.6.1-arm64.dmg). Open it in Finder and drag **Sonora** into **Applications**. Eject the disk image.
+3. Open the installed copy. Allow Bluetooth access if you want to control your headphones, then connect them in **System Settings → Bluetooth**. Keep the default name `WH-1000XM6`.
+
+> [!IMPORTANT]
+> This independent build has a local ad hoc signature and has not been notarized by Apple. macOS may block the first launch. Read [the step-by-step installation and security guide](INSTALL.md) before deciding whether to open it. No developer account or Terminal commands are required for installation.
+
+## What you can do
+
+| | |
+| --- | --- |
+| **Noise control** | Choose ANC, Ambient Sound or Off. Set Ambient level 1–20, automatic adjustment, sensitivity and Focus on Voice. Sonora can pause Speak-to-Chat in voice-focused Ambient and remember your choice for ANC. |
+| **Listening modes** | Switch between Standard and Cinema. Check DSEE Extreme activity, edit a 10-band EQ and save curves on this Mac. Some listening modes limit processing options. |
+| **Multipoint** | See connected devices. Switch or pin the audio source, release the pin or disconnect one device while keeping it paired. Check the codec reported for the current stream. |
+| **Menu bar** | See battery percentage, control playback and check the connection summary. Hover to keep a popup open. Closing the main window keeps Sonora available. |
+| **Stereo & calls** | Get a warning when the Mac drops to a low-quality headset format. Switch to the built-in mic from the alert when available. Choose a separate microphone for calls. |
+| **Usage** | Track time worn, playback by mode and the last seven days. Statistics reflect activity observed by Sonora. Battery health and lifetime counters are unavailable. |
+| **Appearance & speech** | Match macOS or adjust Liquid Glass opacity. Choose a theme, an app icon and optional voice prompts. Polish Sonora announcements play locally on the active XM6. |
+
+| [10-band equalizer](media/equalizer.png) | [Light mode and Liquid Glass](media/appearance.png) |
+| --- | --- |
+| ![Custom headphone EQ](media/equalizer.png) | ![Liquid Glass settings](media/appearance.png) |
+
+[View all screenshots](media/README.md) · [Usage tips, keyboard shortcuts and troubleshooting](GUIDE.md) · [Privacy and release verification](SECURITY.md)
+
+## Using a phone, TV or another Mac audio app
+
+The Mac must remain connected to the XM6. You can adjust sound settings while another paired device plays. Some changes produce a headset tone. Switching or disconnecting a source may interrupt playback. The headphones report one current codec, with no live bitrate.
+
+**Sony | Sound Connect** on a phone can temporarily take over control. Sonora waits and reads the settings again when the channel becomes available. Use the [Sony WH-1000XM6 Help Guide](https://helpguide.sony.net/mdr/2984/v1/en/) for pairing, firmware updates and features tied to the mobile app.
+
+**Fala is optional.** With Fala 1.1 on the same Mac, Click to Chat can briefly enable Ambient Sound at 20/20 and restore the earlier mode. [Set up Fala and Sonora](GUIDE.md#fala)
+
+## Releases and support
+
+- [Sonora 1.6.1 · build 13](https://github.com/donrafau/Sonora/releases/tag/v1.6.1) · [SHA-256 checksum](https://github.com/donrafau/Sonora/releases/download/v1.6.1/SHA256SUMS.txt) · [Report an issue](https://github.com/donrafau/Sonora/issues/new/choose)
+- This repository distributes the finished app and documentation. GitHub’s automatic **Source code** archives contain the documentation and screenshots. The executable is in the **DMG** under Releases.
+- Describe reproducible issues in English or Polish. Remove personal names, song titles and device addresses from screenshots before posting.
+
+Sonora is independent of Sony and Apple. Product names and trademarks belong to their respective owners. [Credits](SECURITY.md#credits)

@@ -1,0 +1,64 @@
+<p align="center">
+  <img src="media/sonora.png" width="104" alt="Ikona Sonory">
+</p>
+
+<h1 align="center">Sonora dla Sony WH-1000XM6</h1>
+
+<p align="center">
+  <strong>Steruj słuchawkami Sony z paska menu na Macu.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/donrafau/Sonora/releases/download/v1.6.1/Sonora-1.6.1-arm64.dmg"><strong>Pobierz Sonorę 1.6.1 na Maca ↓</strong></a> ·
+  <a href="INSTALACJA.md">Instalacja krok po kroku</a> ·
+  <a href="README.md">English</a>
+</p>
+
+<p align="center">macOS 26 lub nowszy · Apple Silicon · Polski i angielski · 11,9 MiB</p>
+
+![Sonora na macOS z ustawieniami Sony WH-1000XM6, stanem baterii, kodekiem AAC i trybem Ambient](media/dzwiek.png)
+
+**Sonora** to niezależna aplikacja na Maca do sterowania słuchawkami nausznymi Sony WH-1000XM6. Możesz włączyć redukcję hałasu, usłyszeć rozmówcę obok siebie albo przełączyć dźwięk z telefonu na Maca bez przerywania połączenia Bluetooth. Sonora odczytuje ustawienia bezpośrednio ze słuchawek. Działa lokalnie i nie wymaga konta.
+
+## Pierwsze uruchomienie
+
+1. Wybierz **menu Apple → Ten Mac** i sprawdź procesor i wersję systemu. Potrzebujesz Maca z układem Apple z serii M, macOS 26 lub nowszego i słuchawek **WH-1000XM6**. Testy sprzętowe wykonano na wersji oprogramowania 3.1.5.
+2. Pobierz [Sonora-1.6.1-arm64.dmg](https://github.com/donrafau/Sonora/releases/download/v1.6.1/Sonora-1.6.1-arm64.dmg). Otwórz plik w Finderze, przeciągnij **Sonorę** do folderu **Aplikacje** i wysuń obraz dysku.
+3. Uruchom zainstalowaną kopię. Aby sterować słuchawkami, zezwól Sonorze na Bluetooth. Wybierz **Ustawienia systemowe → Bluetooth** i połącz słuchawki. Pozostaw nazwę `WH-1000XM6`.
+
+> [!IMPORTANT]
+> Ta wersja ma lokalny podpis ad hoc. Nie ma podpisu Apple Developer ID ani poświadczenia Apple. Przy pierwszym uruchomieniu macOS może wyświetlić ostrzeżenie. [Instrukcja ze wskazówkami dotyczącymi bezpieczeństwa](INSTALACJA.md) wyjaśnia, co zrobić krok po kroku. Do instalacji nie potrzebujesz konta deweloperskiego ani Terminala.
+
+## Co możesz zrobić w Sonorze
+
+| Funkcja | Możliwości |
+| --- | --- |
+| **Redukcja hałasu i otoczenie** | Wybierz ANC, Ambient Sound albo wyłącz oba tryby. Ustaw poziom 1–20, automatykę, czułość i skupienie na głosie. Przy skupieniu na głosie Sonora może wyłączyć Speak-to-Chat, a po powrocie do ANC przywrócić Twój wybór. |
+| **Dźwięk** | Przełączaj tryby Standard i Cinema, sprawdź działanie DSEE Extreme i ustaw korektor dziesięciopasmowy. Zapisuj własne krzywe na Macu. Niektóre tryby ograniczają dostępność efektów. |
+| **Dwa urządzenia Bluetooth** | Sprawdź bieżący kodek i źródło dźwięku. Przełącz źródło, przypnij je lub odłącz jedno urządzenie bez usuwania parowania. |
+| **Pasek menu** | Zobacz procent baterii, steruj odtwarzaniem i sprawdź ustawienia po połączeniu. Najedź kursorem na powiadomienie, aby zatrzymać odliczanie. Zamknięcie okna pozostawia aplikację na pasku. |
+| **Stereo i rozmowy** | Gdy Mac obniży jakość dźwięku, Sonora może wyświetlić ostrzeżenie i zaproponować przejście na wbudowany mikrofon. Osobno wybierzesz mikrofon do rozmów. |
+| **Statystyki** | Sprawdź czas noszenia, odtwarzanie według trybu i ostatnie siedem dni. Sonora zlicza aktywność od chwili rozpoczęcia pomiaru. Słuchawki nie udostępniają jej kondycji baterii ani pełnego czasu pracy od nowości. |
+| **Wygląd i komunikaty** | Dopasuj Liquid Glass do macOS albo ustaw własne krycie. Wybierz motyw i ikonę. Opcjonalne polskie komunikaty są odtwarzane lokalnie, gdy aktywnym wyjściem są te słuchawki. |
+
+| [Korektor](media/korektor.png) | [Wygląd i Liquid Glass](media/wyglad.png) |
+| --- | --- |
+| ![Ustawienia korektora Sony na Macu](media/korektor.png) | ![Suwak krycia i opcje po połączeniu](media/wyglad.png) |
+
+[Galeria](media/README.md) · [Poradnik, skróty i rozwiązywanie problemów](PORADNIK.md) · [Prywatność i weryfikacja pliku](SECURITY.md#polski)
+
+## Telefon, telewizor i Fala
+
+Mac musi pozostać połączony z XM6. Możesz zmienić ustawienia, gdy muzyka gra z drugiego urządzenia. Słuchawki mogą odegrać sygnał. Zmiana źródła lub rozłączenie może zatrzymać odtwarzanie. XM6 zgłaszają jeden kodek bieżącego strumienia bez dokładnej przepływności.
+
+Gdy **Sony | Sound Connect** na telefonie zajmie sterowanie, Sonora poczeka i automatycznie odczyta nowe ustawienia po odzyskaniu dostępu. Informacje o parowaniu, aktualizacjach oprogramowania i funkcjach mobilnych znajdziesz w [instrukcji Sony WH-1000XM6](https://helpguide.sony.net/mdr/2984/v1/pl/).
+
+**Fala jest opcjonalna.** Jeśli korzystasz na tym samym Macu z Fali 1.1, funkcja Click to Chat może na chwilę włączyć Ambient 20/20, a potem przywrócić poprzedni tryb. [Jak połączyć Falę z Sonorą](PORADNIK.md#fala)
+
+## Pobieranie i pomoc
+
+- [Sonora 1.6.1 · kompilacja 13](https://github.com/donrafau/Sonora/releases/tag/v1.6.1) · [Suma kontrolna SHA-256](https://github.com/donrafau/Sonora/releases/download/v1.6.1/SHA256SUMS.txt) · [Zgłoś problem](https://github.com/donrafau/Sonora/issues/new/choose)
+- To repozytorium zawiera gotową aplikację i dokumentację. Archiwa **Source code**, które GitHub dodaje automatycznie, zawierają dokumentację i zrzuty ekranu. Do instalacji wybierz **DMG** w sekcji Releases.
+- Zgłoszenie możesz napisać po polsku lub angielsku. Przed publikacją usuń ze zrzutów nazwy prywatnych urządzeń, tytuły nagrań i adresy Bluetooth.
+
+Sonora to niezależny projekt. Sony i Apple nie są jego wydawcami. Nazwy i znaki towarowe należą do ich właścicieli. [Materiały i podziękowania](SECURITY.md#credits)
