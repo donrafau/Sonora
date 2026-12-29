@@ -18,7 +18,9 @@
 
 <p align="center">macOS 26+ · Apple silicon · English &amp; Polish · 11.9 MiB</p>
 
-<p align="center"><a href="TESTING.md">Testing 1.7.0</a> · 1000X THE COLLEXION, WH-1000XM5 &amp; WH-1000XM4 · <a href="TESTY.md">Testy po polsku</a></p>
+<p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/v1.7.0">Mac preview 1.7.0</a> · <a href="TESTING.md">Testing guide</a> · 1000X THE COLLEXION, WH-1000XM5 &amp; WH-1000XM4 · <a href="TESTY.md">Testy po polsku</a></p>
+
+<p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.2"><strong>Windows 11 x64 preview · 1.1.0-preview.2 ↓</strong></a><br>Test release · unsigned · native Windows and physical headset testing pending</p>
 
 <p align="center">
   Sonora works with <a href="https://github.com/donrafau/Fala"><strong>Fala</strong></a> · <a href="GUIDE.md#fala">Set up both apps</a><br>
@@ -41,7 +43,7 @@ All three new profiles are **experimental**. We checked them with simulations an
 
 ## Roadmap
 
-[Windows 11 x64 · 1.1.0-preview.1](https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.1) is now available as a separate test release (portable ZIP and installer EXE, changelog, first-run guide, feedback guide and SHA-256). WH-1000XX, XM5 and XM4 profiles are experimental; all four models including XM6 require physical Windows tests. The app and installer are unsigned. Keep OS protections enabled. Stable macOS 1.6.1 and the Mac 1.7.0 preview are unchanged. Mac instructions below do not apply to Windows.
+[Windows 11 x64 · 1.1.0-preview.2](https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.2) is the redesigned separate test release (portable ZIP and installer EXE, changelog, first-run guide, feedback guide, licenses and SHA-256). The new interface includes local headphone photo customization. WH-1000XX, XM5 and XM4 profiles are experimental; all four models including XM6 require physical Windows tests. The app and installer are unsigned. Keep OS protections enabled. Stable macOS 1.6.1 and the Mac 1.7.0 preview are unchanged. Mac instructions below do not apply to Windows.
 
 ## Get started
 
@@ -87,7 +89,7 @@ Both apps work independently. [Download Fala](https://github.com/donrafau/Fala/r
 ## Releases and support
 
 - [Sonora 1.6.1 · build 13](https://github.com/donrafau/Sonora/releases/tag/v1.6.1) · [SHA-256 checksum](https://github.com/donrafau/Sonora/releases/download/v1.6.1/SHA256SUMS.txt) · [Report an issue](https://github.com/donrafau/Sonora/issues/new/choose)
-- This repository distributes the finished app and documentation. GitHub’s automatic **Source code** archives contain the documentation and screenshots. The executable is in the **DMG** under Releases.
+- This repository distributes the finished app and documentation. GitHub’s automatic **Source code** archives contain the documentation and screenshots. The Mac app is in the **DMG**; the Windows preview is in the **ZIP** or **EXE** under Releases.
 - Describe reproducible issues in English or Polish. Remove personal names, song titles and device addresses from screenshots before posting.
 
 Sonora is independent of Sony and Apple. Product names and trademarks belong to their respective owners. [Credits](SECURITY.md#credits)
