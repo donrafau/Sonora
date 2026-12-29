@@ -20,6 +20,10 @@
 
 **Sonora** to niezależna aplikacja na Maca do sterowania słuchawkami nausznymi Sony WH-1000XM6. Możesz włączyć redukcję hałasu, usłyszeć rozmówcę obok siebie albo przełączyć dźwięk z telefonu na Maca bez przerywania połączenia Bluetooth. Sonora odczytuje ustawienia bezpośrednio ze słuchawek. Działa lokalnie i nie wymaga konta.
 
+## Plany rozwoju
+
+Planujemy wydać Sonorę na **Windows 11** i dodać obsługę **kolejnych modeli słuchawek Sony**. Obecnie Sonora działa wyłącznie na Macu ze słuchawkami WH-1000XM6.
+
 ## Pierwsze uruchomienie
 
 1. Wybierz **menu Apple → Ten Mac** i sprawdź procesor i wersję systemu. Potrzebujesz Maca z układem Apple z serii M, macOS 26 lub nowszego i słuchawek **WH-1000XM6**. Testy sprzętowe wykonano na wersji oprogramowania 3.1.5.
