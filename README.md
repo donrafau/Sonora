@@ -24,6 +24,10 @@
 
 **Po polsku** · Sonora to aplikacja na macOS do obsługi słuchawek Sony WH-1000XM6. Zmienisz redukcję hałasu ANC, tryb otoczenia, korektor i źródło dźwięku bez sięgania po telefon. [Opis po polsku](README.pl.md) · [Instalacja krok po kroku](INSTALACJA.md)
 
+## Roadmap
+
+We plan to release Sonora for **Windows 11** and add support for **more Sony headphone models**. The current release supports only the WH-1000XM6 on macOS.
+
 ## Get started
 
 1. Open **Apple menu → About This Mac**. You need an Apple M-series chip, macOS 26 or later and the **WH-1000XM6**. Tested with headphone firmware 3.1.5.
