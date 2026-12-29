@@ -18,6 +18,8 @@
 
 <p align="center">macOS 26+ · Apple silicon · English &amp; Polish · 11.9 MiB</p>
 
+<p align="center"><a href="TESTING.md">Testing 1.7.0</a> · 1000X THE COLLEXION, WH-1000XM5 &amp; WH-1000XM4 · <a href="TESTY.md">Testy po polsku</a></p>
+
 <p align="center">
   Sonora works with <a href="https://github.com/donrafau/Fala"><strong>Fala</strong></a> · <a href="GUIDE.md#fala">Set up both apps</a><br>
   Hold one shortcut to quiet Mac audio and hear the room. Release it to restore your settings.
@@ -29,9 +31,17 @@
 
 **Po polsku** · Sonora to aplikacja na macOS do obsługi słuchawek Sony WH-1000XM6. Zmienisz redukcję hałasu ANC, tryb otoczenia, korektor i źródło dźwięku bez sięgania po telefon. [Opis po polsku](README.pl.md) · [Instalacja krok po kroku](INSTALACJA.md)
 
+## Test release · Sonora 1.7.0 (14)
+
+**Have a 1000X THE COLLEXION (WH-1000XX), WH-1000XM5 or WH-1000XM4?** The [Mac preview](https://github.com/donrafau/Sonora/releases/tag/v1.7.0) selects a profile and shows the controls reported by your headphones. Start with the model and battery. You can [share a result](https://github.com/donrafau/Sonora/issues/new?template=test-1-7.md) without changing a setting. Reports are public and optional. Leave out personal data, serial numbers, Bluetooth addresses and logs.
+
+All three new profiles are **experimental**. We checked them with simulations and available device reports. Physical testing is still needed. Earlier WH-1000XM6 hardware tests predate this build. The preview has an ad hoc signature and lacks Apple notarization. [Read the installation steps, model differences and test limits](TESTING.md) · [Instrukcja po polsku](TESTY.md).
+
+**Stable download and instructions below · [Sonora 1.6.1 for WH-1000XM6](https://github.com/donrafau/Sonora/releases/latest)**
+
 ## Roadmap
 
-We plan to release Sonora for **Windows 11** and add support for **more Sony headphone models**. The current release supports only the WH-1000XM6 on macOS.
+We plan to release Sonora for **Windows 11** and add support for **more Sony headphone models**. The stable 1.6.1 release supports WH-1000XM6 on macOS.
 
 ## Get started
 

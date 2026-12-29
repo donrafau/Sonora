@@ -16,6 +16,8 @@
 
 <p align="center">macOS 26 lub nowszy · Apple Silicon · Polski i angielski · 11,9 MiB</p>
 
+<p align="center"><a href="TESTY.md">Wersja testowa 1.7.0</a> · 1000X THE COLLEXION, WH-1000XM5 i WH-1000XM4</p>
+
 <p align="center">
   Sonora współpracuje z <a href="https://github.com/donrafau/Fala/blob/main/README.pl.md"><strong>Falą</strong></a> · <a href="PORADNIK.md#fala">Jak połączyć aplikacje</a><br>
   Przytrzymaj skrót, żeby przyciszyć dźwięk z Maca i usłyszeć otoczenie. Puść, żeby wrócić do swoich ustawień.
@@ -25,9 +27,17 @@
 
 **Sonora** to niezależna aplikacja na Maca do sterowania słuchawkami nausznymi Sony WH-1000XM6. Możesz włączyć redukcję hałasu, usłyszeć rozmówcę obok siebie albo przełączyć dźwięk z telefonu na Maca bez przerywania połączenia Bluetooth. Sonora odczytuje ustawienia bezpośrednio ze słuchawek. Działa lokalnie i nie wymaga konta.
 
+## Wydanie testowe · Sonora 1.7.0 (14)
+
+**Masz 1000X THE COLLEXION (WH-1000XX), WH-1000XM5 lub WH-1000XM4?** [Wersja testowa na Maca](https://github.com/donrafau/Sonora/releases/tag/v1.7.0) dobiera profil i pokazuje opcje zgłaszane przez słuchawki. Zacznij od modelu i poziomu baterii. Możesz [zgłosić wynik](https://github.com/donrafau/Sonora/issues/new?template=test-1-7.md) bez zmiany ustawień. Zgłoszenie jest dobrowolne i publiczne. Pomiń dane osobowe, numery seryjne, adresy Bluetooth i logi.
+
+Trzy nowe profile są **eksperymentalne**. Sprawdziliśmy je w symulacji i na podstawie dostępnych zapisów odpowiedzi urządzeń. Brakuje prób na fizycznych egzemplarzach. Testy sprzętowe WH-1000XM6 dotyczyły wcześniejszych wydań. Wersja testowa ma podpis ad hoc i nie ma notaryzacji Apple. [Instalacja, różnice między modelami i ograniczenia prób](TESTY.md) · [English guide](TESTING.md).
+
+**Pobieranie i instrukcje poniżej dotyczą stabilnej [Sonory 1.6.1 dla WH-1000XM6](https://github.com/donrafau/Sonora/releases/latest)**
+
 ## Plany rozwoju
 
-Planujemy wydać Sonorę na **Windows 11** i dodać obsługę **kolejnych modeli słuchawek Sony**. Obecnie Sonora działa wyłącznie na Macu ze słuchawkami WH-1000XM6.
+Planujemy wydać Sonorę na **Windows 11** i dodać obsługę **kolejnych modeli słuchawek Sony**. Stabilna Sonora 1.6.1 obsługuje WH-1000XM6 na Macu.
 
 ## Pierwsze uruchomienie
 
