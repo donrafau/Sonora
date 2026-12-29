@@ -16,6 +16,11 @@
 
 <p align="center">macOS 26 lub nowszy · Apple Silicon · Polski i angielski · 11,9 MiB</p>
 
+<p align="center">
+  Sonora współpracuje z <a href="https://github.com/donrafau/Fala/blob/main/README.pl.md"><strong>Falą</strong></a> · <a href="PORADNIK.md#fala">Jak połączyć aplikacje</a><br>
+  Przytrzymaj skrót, żeby przyciszyć dźwięk z Maca i usłyszeć otoczenie. Puść, żeby wrócić do swoich ustawień.
+</p>
+
 ![Sonora na macOS z ustawieniami Sony WH-1000XM6, stanem baterii, kodekiem AAC i trybem Ambient](media/dzwiek.png)
 
 **Sonora** to niezależna aplikacja na Maca do sterowania słuchawkami nausznymi Sony WH-1000XM6. Możesz włączyć redukcję hałasu, usłyszeć rozmówcę obok siebie albo przełączyć dźwięk z telefonu na Maca bez przerywania połączenia Bluetooth. Sonora odczytuje ustawienia bezpośrednio ze słuchawek. Działa lokalnie i nie wymaga konta.
@@ -57,7 +62,13 @@ Mac musi pozostać połączony z XM6. Możesz zmienić ustawienia, gdy muzyka gr
 
 Gdy **Sony | Sound Connect** na telefonie zajmie sterowanie, Sonora poczeka i automatycznie odczyta nowe ustawienia po odzyskaniu dostępu. Informacje o parowaniu, aktualizacjach oprogramowania i funkcjach mobilnych znajdziesz w [instrukcji Sony WH-1000XM6](https://helpguide.sony.net/mdr/2984/v1/pl/).
 
-**Fala jest opcjonalna.** Jeśli korzystasz na tym samym Macu z Fali 1.1, funkcja Click to Chat może na chwilę włączyć Ambient 20/20, a potem przywrócić poprzedni tryb. [Jak połączyć Falę z Sonorą](PORADNIK.md#fala)
+## Sonora + Fala
+
+[Fala](https://github.com/donrafau/Fala/blob/main/README.pl.md) pozwala ustawić osobne priorytety dla wyjścia dźwięku i mikrofonu. Gdy ponownie połączysz **WH-1000XM6**, Mac może automatycznie wybrać je do odtwarzania i nadal korzystać z mikrofonu MacBooka.
+
+W **Click to Chat** przytrzymaj wybrany skrót. Fala przyciszy dźwięk aplikacji na Macu, a Sonora włączy tryb otoczenia na poziomie 20/20. Usłyszysz rozmówcę przez mikrofony słuchawek. Gdy puścisz klawisze, wrócą poprzednia głośność i tryb słuchawek. Przez cały czas to Sonora steruje słuchawkami przez Bluetooth.
+
+Obie aplikacje działają też osobno. [Pobierz Falę](https://github.com/donrafau/Fala/releases/latest) · [Jak połączyć Sonorę z Falą](PORADNIK.md#fala)
 
 ## Pobieranie i pomoc
 

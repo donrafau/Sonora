@@ -62,7 +62,7 @@ For a call on iPhone, leave routing to the phone. Sonora cannot force a hands-fr
 
 ## Fala
 
-Fala 1.1 is an optional, separate app. With both apps installed in Applications or your account’s Applications folder, start them in either order. Look for **Connected to Fala** under **Settings → When connected**.
+[Fala 1.1](https://github.com/donrafau/Fala/releases/tag/v1.1.0) is an optional, separate app. With both apps installed in Applications or your account’s Applications folder, start them in either order. Look for **Connected to Fala** under **Settings → When connected**.
 
 1. In Fala, select the WH-1000XM6 as the Mac’s stereo output. Pause playback on your second device.
 2. Under **Click to Chat**, select **Otoczenie Sony**. Start monitoring. Fala lowers app audio and Sonora asks for Ambient 20/20 with automatic adjustment and Focus on Voice temporarily off.

@@ -18,6 +18,11 @@
 
 <p align="center">macOS 26+ · Apple silicon · English &amp; Polish · 11.9 MiB</p>
 
+<p align="center">
+  Sonora works with <a href="https://github.com/donrafau/Fala"><strong>Fala</strong></a> · <a href="GUIDE.md#fala">Set up both apps</a><br>
+  Hold one shortcut to quiet Mac audio and hear the room. Release it to restore your settings.
+</p>
+
 ![Sonora for Mac showing Sony WH-1000XM6 battery, AAC codec, Ambient Sound, Focus on Voice, Cinema and DSEE Extreme](media/sound.png)
 
 **Sonora** is an independent Mac app for the Sony WH-1000XM6 over-ear headphones. Switch from noise cancelling to Ambient Sound, adjust the equalizer or pin a Bluetooth source without reaching for your phone. The app reads settings directly from the headphones, works locally and requires no account.
@@ -61,7 +66,13 @@ The Mac must remain connected to the XM6. You can adjust sound settings while an
 
 **Sony | Sound Connect** on a phone can temporarily take over control. Sonora waits and reads the settings again when the channel becomes available. Use the [Sony WH-1000XM6 Help Guide](https://helpguide.sony.net/mdr/2984/v1/en/) for pairing, firmware updates and features tied to the mobile app.
 
-**Fala is optional.** With Fala 1.1 on the same Mac, Click to Chat can briefly enable Ambient Sound at 20/20 and restore the earlier mode. [Set up Fala and Sonora](GUIDE.md#fala)
+## Sonora + Fala
+
+[Fala](https://github.com/donrafau/Fala) lets you set separate priorities for headphones, speakers and microphones. For example, your **WH-1000XM6** can take over when they reconnect while the MacBook microphone stays selected.
+
+With **Click to Chat**, hold your shortcut to lower app audio on the Mac and switch the headphones to Ambient Sound at 20/20. You hear the room through the headphones’ own microphones. Release the keys to return to your previous volume and listening mode. Sonora keeps control of the headphones over Bluetooth throughout.
+
+Both apps work independently. [Download Fala](https://github.com/donrafau/Fala/releases/latest) · [Set up Sonora and Fala](GUIDE.md#fala)
 
 ## Releases and support
 

@@ -62,7 +62,7 @@ Jeśli odbierasz na iPhonie, wybierz wyjście na telefonie. Mac nie zawsze może
 
 ## Fala
 
-Fala 1.1 jest osobną, opcjonalną aplikacją. Umieść oba programy w Aplikacjach lub w folderze Aplikacje swojego konta i otwórz je w dowolnej kolejności. W **Ustawieniach → Po podłączeniu** Sonora powinna pokazać „Połączono z Falą”.
+[Fala 1.1](https://github.com/donrafau/Fala/releases/tag/v1.1.0) jest osobną, opcjonalną aplikacją. Umieść oba programy w Aplikacjach lub w folderze Aplikacje swojego konta i otwórz je w dowolnej kolejności. W **Ustawieniach → Po podłączeniu** Sonora powinna pokazać „Połączono z Falą”.
 
 1. W Fali wybierz **WH-1000XM6** jako wyjście stereo Maca. Wstrzymaj odtwarzanie na drugim urządzeniu.
 2. W sekcji **Click to Chat** wybierz **Otoczenie Sony**. Włącz odsłuch. Fala przyciszy aplikacje, a Sonora ustawi Ambient 20/20 z tymczasowo wyłączoną automatyką i skupieniem na głosie.
