@@ -22,6 +22,7 @@ Podgląd i ostrzeżenie o jakości mogą znikać po 5, 8, 12 lub 20 sekundach. K
 
 - **ANC, Ambient lub Wyłączone.** W trybie Ambient ustaw poziom od 1 do 20, skupienie na głosie, automatykę i jej czułość. Suwak pokazuje ustawienie zgłoszone przez słuchawki. Faktyczne wzmocnienie dźwięków może się zmieniać wraz z otoczeniem.
 - **Speak-to-Chat.** Domyślna reguła wyłącza funkcję, gdy jednocześnie działają Ambient i skupienie na głosie. Po powrocie do ANC Sonora przywraca ostatni wybór dla ANC. W **Ustawieniach → Speak-to-Chat** możesz zmienić tę regułę lub przywrócić jej domyślne wartości. Pozostałe tryby kontrolujesz ręcznie.
+- **Zapowiedzi podczas rozmowy.** Przy włączonym Speak-to-Chat wciąż usłyszysz potwierdzenie ręcznego wyboru w Sonorze, jeśli komunikaty są aktywne. Gdy słuchawki wykryją mowę, Sonora przerywa zapowiedź i pomija automatyczne przejście do Ambient oraz powrót. Jeśli brakuje informacji o rozmowie, może również pominąć zmianę z telefonu. [Krótka próba i ograniczenia](SPEAK-TO-CHAT.md#polski)
 - **Standard i Cinema.** Jeśli nie możesz włączyć DSEE Extreme lub zmienić korektora, spróbuj trybu Standard. Niektóre efekty wzajemnie się wykluczają. Dostępność Muzyki w tle zależy również od konfiguracji asystenta głosowego w Sony | Sound Connect.
 - **Korektor.** Zmień wartości dziesięciu pasm i zapisz krzywą na Macu. Sprawdź ją przed kliknięciem **Zastosuj**. Zmienisz profil „Własny” w słuchawkach. Profile „Własny 1” i „Własny 2” pozostaną bez zmian. Jeśli drugie urządzenie zmieni ustawienia, sprawdź nowe wartości.
 - **Komunikaty głosowe.** Włącz je w ustawieniach Sonory. Załóż XM6 i upewnij się, że źródłem jest Mac, a wyjściem stereo ta sama para. Podczas rozmów i po zmianie wyjścia aplikacja pomija lub przerywa komunikaty. Przyciszanie innych aplikacji zależy od obsługi przez macOS. Polski głos odtwarza Mac. Oprogramowanie słuchawek pozostaje bez zmian.
@@ -62,7 +63,7 @@ Jeśli odbierasz na iPhonie, wybierz wyjście na telefonie. Mac nie zawsze może
 
 ## Fala
 
-[Fala 1.1](https://github.com/donrafau/Fala/releases/tag/v1.1.0) jest osobną, opcjonalną aplikacją. Umieść oba programy w Aplikacjach lub w folderze Aplikacje swojego konta i otwórz je w dowolnej kolejności. W **Ustawieniach → Po podłączeniu** Sonora powinna pokazać „Połączono z Falą”.
+[Fala](https://github.com/donrafau/Fala/releases/latest) jest osobną, opcjonalną aplikacją. Umieść oba programy w Aplikacjach lub w folderze Aplikacje swojego konta i otwórz je w dowolnej kolejności. W **Ustawieniach → Po podłączeniu** Sonora powinna pokazać „Połączono z Falą”.
 
 1. W Fali wybierz **WH-1000XM6** jako wyjście stereo Maca. Wstrzymaj odtwarzanie na drugim urządzeniu.
 2. W sekcji **Click to Chat** wybierz **Otoczenie Sony**. Włącz odsłuch. Fala przyciszy aplikacje, a Sonora ustawi Ambient 20/20 z tymczasowo wyłączoną automatyką i skupieniem na głosie.

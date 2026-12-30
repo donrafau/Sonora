@@ -1,12 +1,12 @@
-[Sonora](README.pl.md) · [English](TESTING.md) · [Wersja stabilna 1.6.1](https://github.com/donrafau/Sonora/releases/tag/v1.6.1)
+[Sonora](README.pl.md) · [English](TESTING.md) · [Wersja stabilna 1.6.2](https://github.com/donrafau/Sonora/releases/tag/v1.6.2)
 
-# Jak przetestować Sonorę 1.7.0 na Macu
+# Jak przetestować Sonorę 1.7.1 na Macu
 
-**Kompilacja 14 · macOS 26 lub nowszy · Apple silicon · polski i angielski**
+**Kompilacja 16 · macOS 26 lub nowszy · Apple silicon · polski i angielski**
 
-Masz słuchawki **1000X THE COLLEXION (WH-1000XX)**, **WH-1000XM5** albo **WH-1000XM4**? Na początek wystarczy minuta. Sprawdź, czy Sonora rozpoznała model i odczytała poziom baterii. Możesz zgłosić wynik bez zmiany ustawień. Jeśli na co dzień korzystasz z WH-1000XM6, [wersją stabilną pozostaje 1.6.1](INSTALACJA.md).
+Masz słuchawki **1000X THE COLLEXION (WH-1000XX)**, **WH-1000XM5** albo **WH-1000XM4**? Na początek wystarczy minuta. Sprawdź, czy Sonora rozpoznała model i odczytała poziom baterii. Możesz zgłosić wynik bez zmiany ustawień. Jeśli na co dzień korzystasz z WH-1000XM6, [wersją stabilną pozostaje 1.6.2](INSTALACJA.md).
 
-[**Pobierz testowy DMG**](https://github.com/donrafau/Sonora/releases/download/v1.7.0/Sonora-1.7.0-arm64.dmg) · [Opis wydania](https://github.com/donrafau/Sonora/releases/tag/v1.7.0) · [Zgłoś wynik](https://github.com/donrafau/Sonora/issues/new?template=test-1-7.md)
+[**Pobierz testowy DMG**](https://github.com/donrafau/Sonora/releases/download/v1.7.1/Sonora-1.7.1-arm64.dmg) · [Opis wydania](https://github.com/donrafau/Sonora/releases/tag/v1.7.1) · [Zgłoś wynik](https://github.com/donrafau/Sonora/issues/new?template=test-1-7.md)
 
 ![Symulacja WH-1000XX w Sonorze z pięcioma trybami słuchania i DSEE Ultimate](media/preview-1.7-pl.png)
 
@@ -23,16 +23,16 @@ Sonora szuka połączonej pary, sprawdza usługę sterowania Sony i porównuje d
 | [WH-1000XM4](https://helpguide.sony.net/mdr/wh1000xm4/v1/pl/) | **Eksperymentalny.** Korektor i ręczny Ambient jak w XM5, dodatkowo redukcja szumu wiatru. Starszy protokół ogranicza sterowanie źródłami i nie pozwala pewnie wykryć rozmowy na drugim urządzeniu. Unikaj zmian w czasie rozmów. |
 | [WH-1000XM6](https://helpguide.sony.net/mdr/2984/v1/pl/) | Dotychczasowy profil. Automatyczny Ambient, DSEE Extreme, dziesięć pasm i tryby słuchania, w tym Cinema. Sterowanie Ambient przez Click to Chat w Fali działa tylko w profilu XM6. |
 
-Trzy nowe profile sprawdziliśmy w symulacji i na podstawie dostępnych zapisów odpowiedzi urządzeń. **Brakuje prób na fizycznych egzemplarzach.** Testy sprzętowe XM6 dotyczyły wcześniejszych wydań Sonory. Obecna wersja przeszła 4076 sprawdzeń automatycznych i 109 sprawdzeń interfejsu w 54 symulowanych widokach. Próby objęły wybór modelu, utratę połączenia, spóźnione i uszkodzone odpowiedzi oraz ponowny odczyt ustawień. Zgodność z konkretną wersją oprogramowania i rzeczywistą zmianę brzmienia można potwierdzić dopiero na słuchawkach.
+Trzy nowe profile sprawdziliśmy w symulacji i na podstawie dostępnych odpowiedzi urządzeń. **Brakuje prób na fizycznych egzemplarzach WH-1000XX, XM5 i XM4.** Wersja 1.7.1 przeszła 4252 sprawdzenia automatyczne. Dodatkowo sprawdziliśmy 72 zmiany połączenia i serię 60 000 powiadomień w symulacji. Podczas próby na WH-1000XM6 polska zapowiedź działała poza rozmową i nie przerywała automatycznego Ambient ani powrotu do ANC. [Raport i krótki test Speak-to-Chat](SPEAK-TO-CHAT.md#polski)
 
 ## Instalacja wersji testowej
 
 1. Otwórz **menu Apple → Ten Mac**. Sprawdź, czy masz układ Apple z serii M i macOS 26 lub nowszy. Ten plik DMG nie działa na Macach z procesorem Intel ani w systemie Windows.
-2. Pobierz `Sonora-1.7.0-arm64.dmg` z sekcji **Assets** na [stronie wydania 1.7.0](https://github.com/donrafau/Sonora/releases/tag/v1.7.0). Archiwa „Source code” tworzone przez GitHub zawierają dokumentację i grafiki. Aplikację znajdziesz w DMG.
-3. Pobierany plik ma **21 309 827 bajtów**. Możesz porównać jego sumę SHA-256 z [opublikowaną sumą](https://github.com/donrafau/Sonora/releases/download/v1.7.0/SHA256SUMS.txt) podaną także poniżej. Jeśli używasz Terminala, dla pliku w Pobranych wpisz `shasum -a 256 "$HOME/Downloads/Sonora-1.7.0-arm64.dmg"`.
+2. Pobierz `Sonora-1.7.1-arm64.dmg` z sekcji **Assets** na [stronie wydania 1.7.1](https://github.com/donrafau/Sonora/releases/tag/v1.7.1). Archiwa „Source code” tworzone przez GitHub zawierają dokumentację i grafiki. Aplikację znajdziesz w DMG.
+3. Pobierany plik ma **21 388 536 bajtów**. Możesz porównać jego sumę SHA-256 z [opublikowaną sumą](https://github.com/donrafau/Sonora/releases/download/v1.7.1/SHA256SUMS.txt) podaną także poniżej. Jeśli używasz Terminala, dla pliku w Pobranych wpisz `shasum -a 256 "$HOME/Downloads/Sonora-1.7.1-arm64.dmg"`.
 
 ```text
-af845a570a15a403b640359839002e29723b24f2734f7263f0cc065d2c3eceeb
+1ece09de938e8d29ae003e6708fc85cb59b597bd769c584e7f5c848a1a69fccb
 ```
 
 > [!WARNING]
@@ -57,5 +57,4 @@ Zgłoszenia są publiczne. Pomiń numery seryjne, adresy Bluetooth, nazwy osób 
 
 ## Powrót do wersji stabilnej
 
-Przywróć ustawienia zmienione podczas testu. Zakończ Sonorę przez **⌘Q**, zastąp aplikację [wydaniem 1.6.1](INSTALACJA.md) i otwórz ją ponownie. Stabilna wersja obsługuje tylko WH-1000XM6. Sama reinstalacja nie cofa zmian zapisanych w słuchawkach. Aby po prostu zakończyć testy, zamknij Sonorę i przenieś aplikację do Kosza.
-
+Przywróć ustawienia zmienione podczas testu. Zakończ Sonorę przez **⌘Q**, zastąp aplikację [wydaniem 1.6.2](INSTALACJA.md) i otwórz ją ponownie. Stabilna wersja obsługuje tylko WH-1000XM6. Sama reinstalacja nie cofa zmian zapisanych w słuchawkach. Aby po prostu zakończyć testy, zamknij Sonorę i przenieś aplikację do Kosza.

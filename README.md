@@ -10,15 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/donrafau/Sonora/releases/download/v1.6.1/Sonora-1.6.1-arm64.dmg"><strong>Download Sonora 1.6.1 for Mac ↓</strong></a> ·
+  <a href="https://github.com/donrafau/Sonora/releases/download/v1.6.2/Sonora-1.6.2-arm64.dmg"><strong>Download Sonora 1.6.2 for Mac ↓</strong></a> ·
   <a href="INSTALL.md">Installation guide</a> ·
   <a href="README.pl.md"><strong>Po polsku</strong></a> ·
   <a href="INSTALACJA.md">Jak zainstalować</a>
 </p>
 
-<p align="center">macOS 26+ · Apple silicon · English &amp; Polish · 11.9 MiB</p>
+<p align="center">macOS 26+ · Apple silicon · English &amp; Polish · 11.8 MiB</p>
 
-<p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/v1.7.0">Mac preview 1.7.0</a> · <a href="TESTING.md">Testing guide</a> · 1000X THE COLLEXION, WH-1000XM5 &amp; WH-1000XM4 · <a href="TESTY.md">Testy po polsku</a></p>
+<p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/v1.7.1">Mac preview 1.7.1</a> · <a href="TESTING.md">Testing guide</a> · 1000X THE COLLEXION, WH-1000XM5 &amp; WH-1000XM4 · <a href="TESTY.md">Testy po polsku</a></p>
 
 <p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.3"><strong>Windows 11 x64 preview · 1.1.0-preview.3 ↓</strong></a><br>Test release · unsigned · native Windows and physical headset testing pending</p>
 
@@ -33,22 +33,28 @@
 
 **Po polsku** · Sonora to aplikacja na macOS do obsługi słuchawek Sony WH-1000XM6. Zmienisz redukcję hałasu ANC, tryb otoczenia, korektor i źródło dźwięku bez sięgania po telefon. [Opis po polsku](README.pl.md) · [Instalacja krok po kroku](INSTALACJA.md)
 
-## Test release · Sonora 1.7.0 (14)
+## Speak-to-Chat without interruptions
 
-**Have a 1000X THE COLLEXION (WH-1000XX), WH-1000XM5 or WH-1000XM4?** The [Mac preview](https://github.com/donrafau/Sonora/releases/tag/v1.7.0) selects a profile and shows the controls reported by your headphones. Start with the model and battery. You can [share a result](https://github.com/donrafau/Sonora/issues/new?template=test-1-7.md) without changing a setting. Reports are public and optional. Leave out personal data, serial numbers, Bluetooth addresses and logs.
+In **1.6.2** for WH-1000XM6 and **1.7.1** for preview users, Sonora stays quiet when your headphones detect speech and temporarily switch to Ambient Sound. It discards pending announcements when the conversation ends. Manual changes outside conversations can still be announced. [Test results and listening check](SPEAK-TO-CHAT.md#english)
 
-All three new profiles are **experimental**. We checked them with simulations and available device reports. Physical testing is still needed. Earlier WH-1000XM6 hardware tests predate this build. The preview has an ad hoc signature and lacks Apple notarization. [Read the installation steps, model differences and test limits](TESTING.md) · [Instrukcja po polsku](TESTY.md).
+Screenshots from earlier releases show product photos. Current Mac downloads use original illustrations.
 
-**Stable download and instructions below · [Sonora 1.6.1 for WH-1000XM6](https://github.com/donrafau/Sonora/releases/latest)**
+## Test release · Sonora 1.7.1 (16)
+
+**Have a 1000X THE COLLEXION (WH-1000XX), WH-1000XM5 or WH-1000XM4?** The [Mac preview](https://github.com/donrafau/Sonora/releases/tag/v1.7.1) selects a profile and shows the controls reported by your headphones. Start with the model and battery. You can [share a result](https://github.com/donrafau/Sonora/issues/new?template=test-1-7.md) without changing a setting. Reports are public and optional. Leave out personal data, serial numbers, Bluetooth addresses and logs.
+
+All three new profiles are **experimental**. We checked them with simulations and available device reports. Physical testing is still needed. We confirmed Speak-to-Chat on WH-1000XM6 using a local build of 1.7.1 with the same executable code. The preview has an ad hoc signature and lacks Apple notarization. [Read the installation steps, model differences and test limits](TESTING.md) · [Instrukcja po polsku](TESTY.md).
+
+**Stable download and instructions below · [Sonora 1.6.2 for WH-1000XM6](https://github.com/donrafau/Sonora/releases/latest)**
 
 ## Roadmap
 
-[Windows 11 x64 · 1.1.0-preview.3](https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.3) is the latest separate test release (portable ZIP and installer EXE, changelog, first-run guide, feedback guide, licenses and SHA-256). It adds EQ charts and profile confirmation, improved connection cards and tray controls, local voice announcements, optional audio ducking (off by default), and local headphone photo customization. WH-1000XX, XM5 and XM4 profiles are experimental; all four models including XM6 require physical Windows tests. The app and installer are unsigned. Keep OS protections enabled. Stable macOS 1.6.1 and the Mac 1.7.0 preview are unchanged. Mac instructions below do not apply to Windows.
+[Windows 11 x64 · 1.1.0-preview.3](https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.3) is the latest separate test release (portable ZIP and installer EXE, changelog, first-run guide, feedback guide, licenses and SHA-256). It adds EQ charts and profile confirmation, improved connection cards and tray controls, local voice announcements, optional audio ducking (off by default), and local headphone photo customization. WH-1000XX, XM5 and XM4 profiles are experimental; all four models including XM6 require physical Windows tests. The app and installer are unsigned. Keep OS protections enabled. Mac instructions below do not apply to Windows.
 
 ## Get started
 
-1. Open **Apple menu → About This Mac**. You need an Apple M-series chip, macOS 26 or later and the **WH-1000XM6**. Tested with headphone firmware 3.1.5.
-2. Download [Sonora-1.6.1-arm64.dmg](https://github.com/donrafau/Sonora/releases/download/v1.6.1/Sonora-1.6.1-arm64.dmg). Open it in Finder and drag **Sonora** into **Applications**. Eject the disk image.
+1. Open **Apple menu → About This Mac**. You need an Apple M-series chip, macOS 26 or later and the **WH-1000XM6**. Our hardware checks used XM6 firmware 3.1.5. See [test coverage by version](SPEAK-TO-CHAT.md#english).
+2. Download [Sonora-1.6.2-arm64.dmg](https://github.com/donrafau/Sonora/releases/download/v1.6.2/Sonora-1.6.2-arm64.dmg). Open it in Finder and drag **Sonora** into **Applications**. Eject the disk image.
 3. Open the installed copy. Allow Bluetooth access if you want to control your headphones, then connect them in **System Settings → Bluetooth**. Keep the default name `WH-1000XM6`.
 
 > [!IMPORTANT]
@@ -88,7 +94,7 @@ Both apps work independently. [Download Fala](https://github.com/donrafau/Fala/r
 
 ## Releases and support
 
-- [Sonora 1.6.1 · build 13](https://github.com/donrafau/Sonora/releases/tag/v1.6.1) · [SHA-256 checksum](https://github.com/donrafau/Sonora/releases/download/v1.6.1/SHA256SUMS.txt) · [Report an issue](https://github.com/donrafau/Sonora/issues/new/choose)
+- [Sonora 1.6.2 · build 15](https://github.com/donrafau/Sonora/releases/tag/v1.6.2) · [SHA-256 checksum](https://github.com/donrafau/Sonora/releases/download/v1.6.2/SHA256SUMS.txt) · [Report an issue](https://github.com/donrafau/Sonora/issues/new/choose)
 - This repository distributes the finished app and documentation. GitHub’s automatic **Source code** archives contain the documentation and screenshots. The Mac app is in the **DMG**; the Windows preview is in the **ZIP** or **EXE** under Releases.
 - Describe reproducible issues in English or Polish. Remove personal names, song titles and device addresses from screenshots before posting.
 

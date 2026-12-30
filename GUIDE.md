@@ -22,6 +22,7 @@ Choose 5, 8, 12 or 20 seconds for the summary and audio warning. Hover to pause 
 
 - **ANC, Ambient or Off.** In Ambient, adjust the level from 1 to 20, enable Focus on Voice or choose automatic adjustment and its sensitivity. The displayed value is the setting reported by the headphones. Actual amplification can vary as your surroundings change.
 - **Speak-to-Chat.** With the default rule, Sonora switches it off when Ambient and Focus on Voice are both active. Back in ANC, your last ANC choice is restored. **Settings → Speak-to-Chat** lets you change or reset this rule. Other modes stay under manual control.
+- **Announcements during conversation.** With Speak-to-Chat enabled, a manual selection in Sonora can still be announced. When the headphones detect speech, Sonora stops any prompt and skips automatic Ambient Sound and the return. When the speech status is unavailable, Sonora may also skip a change made on your phone. [Listening check and limits](SPEAK-TO-CHAT.md#english)
 - **Standard and Cinema.** If the EQ or DSEE controls are unavailable, try Standard. Some processing options are mutually exclusive. Background mode also depends on the voice assistant configuration in Sony | Sound Connect.
 - **Equalizer.** Change the 10 bands and save a curve locally. Review it before clicking **Apply**. This changes the headphones’ Custom preset. Custom 1 and Custom 2 remain intact. If another device changes the preset, review the new settings before applying.
 - **Voice prompts.** Enable Sonora announcements in Settings. The headphones must be worn, this Mac must be the current source, and the same XM6 must be its stereo output. Sonora skips prompts during calls and stops them if the route changes. Optional lowering of other audio depends on macOS support. The Polish recordings play from your Mac and leave the Sony firmware unchanged.
@@ -62,7 +63,7 @@ For a call on iPhone, leave routing to the phone. Sonora cannot force a hands-fr
 
 ## Fala
 
-[Fala 1.1](https://github.com/donrafau/Fala/releases/tag/v1.1.0) is an optional, separate app. With both apps installed in Applications or your account’s Applications folder, start them in either order. Look for **Connected to Fala** under **Settings → When connected**.
+[Fala](https://github.com/donrafau/Fala/releases/latest) is an optional, separate app. With both apps installed in Applications or your account’s Applications folder, start them in either order. Look for **Connected to Fala** under **Settings → When connected**.
 
 1. In Fala, select the WH-1000XM6 as the Mac’s stereo output. Pause playback on your second device.
 2. Under **Click to Chat**, select **Otoczenie Sony**. Start monitoring. Fala lowers app audio and Sonora asks for Ambient 20/20 with automatic adjustment and Focus on Voice temporarily off.

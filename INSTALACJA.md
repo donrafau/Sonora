@@ -2,7 +2,9 @@
 
 # Jak zainstalować Sonorę na Macu
 
-**Sony WH-1000XM6 · Sonora 1.6.1 (13) · macOS 26 lub nowszy**
+**Sony WH-1000XM6 · Sonora 1.6.2 (15) · macOS 26 lub nowszy**
+
+Korzystasz już z Sonory? [Zaktualizuj bieżącą kopię](#aktualizacja-lub-usunięcie). Wybierz [wersję testową](TESTY.md), jeśli masz WH-1000XX, WH-1000XM5 lub WH-1000XM4. Oba wydania zawierają [poprawkę Speak-to-Chat](SPEAK-TO-CHAT.md#polski).
 
 Potrzebujesz kilku minut i dostępu do Bluetooth. Nie musisz zakładać konta na GitHubie, kupować konta Apple Developer, instalować Xcode ani wpisywać poleceń w Terminalu.
 
@@ -15,13 +17,13 @@ Potrzebujesz kilku minut i dostępu do Bluetooth. Nie musisz zakładać konta na
 
 ## 2. Pobierz właściwy plik
 
-[**Pobierz Sonora-1.6.1-arm64.dmg ↓**](https://github.com/donrafau/Sonora/releases/download/v1.6.1/Sonora-1.6.1-arm64.dmg)
+[**Pobierz Sonora-1.6.2-arm64.dmg ↓**](https://github.com/donrafau/Sonora/releases/download/v1.6.2/Sonora-1.6.2-arm64.dmg)
 
-Jeśli wolisz znaleźć plik samodzielnie, otwórz [wydanie 1.6.1 na GitHubie](https://github.com/donrafau/Sonora/releases/tag/v1.6.1) i rozwiń **Assets** na dole strony.
+Jeśli wolisz znaleźć plik samodzielnie, otwórz [wydanie 1.6.2 na GitHubie](https://github.com/donrafau/Sonora/releases/tag/v1.6.2) i rozwiń **Assets** na dole strony.
 
 | Nazwa na GitHubie | Do czego służy |
 | --- | --- |
-| **Sonora-1.6.1-arm64.dmg** | Ten plik pobierz. Zawiera aplikację dla Maca. |
+| **Sonora-1.6.2-arm64.dmg** | Ten plik pobierz. Zawiera aplikację dla Maca. |
 | SHA256SUMS.txt | Pozwala [sprawdzić sumę kontrolną](SECURITY.md#polski). |
 | Source code (zip) lub (tar.gz) | Automatyczne archiwa dokumentacji i zrzutów. Nie zawierają instalatora. |
 
@@ -31,7 +33,7 @@ Sprawdź, czy zaczynasz pobieranie ze strony `github.com/donrafau/Sonora`. Jeśl
 
 1. Otwórz **Finder**. To ikona z uśmiechniętą twarzą w Docku.
 2. Z paska po lewej wybierz **Pobrane**. Jeśli przeglądarka zapisała plik gdzie indziej, otwórz listę pobrań i wybierz **Pokaż w Finderze**.
-3. Kliknij dwukrotnie **Sonora-1.6.1-arm64.dmg**. Po sprawdzeniu pliku macOS otworzy okno instalatora. Jeśli okno się nie pokaże, w Finderze pod **Miejsca** kliknij dysk **Sonora**.
+3. Kliknij dwukrotnie **Sonora-1.6.2-arm64.dmg**. Po sprawdzeniu pliku macOS otworzy okno instalatora. Jeśli okno się nie pokaże, w Finderze pod **Miejsca** kliknij dysk **Sonora**.
 4. Chwyć ikonę Sonory po lewej, przeciągnij ją na folder **Aplikacje** po prawej i puść. Folder może nazywać się **Applications**. Poczekaj na zakończenie kopiowania.
 
    <p align="center"><img src="media/sonora.png" alt="Ikona Sonory" width="70">　→　📁 <strong>Aplikacje</strong></p>

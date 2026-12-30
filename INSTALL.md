@@ -2,7 +2,9 @@
 
 # How to install Sonora on a Mac
 
-**Sony WH-1000XM6 · Sonora 1.6.1 (13) · macOS 26 or later**
+**Sony WH-1000XM6 · Sonora 1.6.2 (15) · macOS 26 or later**
+
+Already using Sonora? [Update the existing copy](#update-or-uninstall). For WH-1000XX, WH-1000XM5 or WH-1000XM4, see the [preview guide](TESTING.md). Both builds include the [Speak-to-Chat fix](SPEAK-TO-CHAT.md#english).
 
 Allow a few minutes. You can install Sonora using Finder and System Settings. You do not need a GitHub account, an Apple Developer membership, Xcode or Terminal.
 
@@ -15,13 +17,13 @@ Allow a few minutes. You can install Sonora using Finder and System Settings. Yo
 
 ## 2. Get the installer
 
-[**Download Sonora-1.6.1-arm64.dmg ↓**](https://github.com/donrafau/Sonora/releases/download/v1.6.1/Sonora-1.6.1-arm64.dmg)
+[**Download Sonora-1.6.2-arm64.dmg ↓**](https://github.com/donrafau/Sonora/releases/download/v1.6.2/Sonora-1.6.2-arm64.dmg)
 
-Alternatively, go to the [1.6.1 release page](https://github.com/donrafau/Sonora/releases/tag/v1.6.1) and expand **Assets** at the bottom.
+Alternatively, go to the [1.6.2 release page](https://github.com/donrafau/Sonora/releases/tag/v1.6.2) and expand **Assets** at the bottom.
 
 | File on GitHub | What it contains |
 | --- | --- |
-| **Sonora-1.6.1-arm64.dmg** | Choose this file to install Sonora on your Mac. |
+| **Sonora-1.6.2-arm64.dmg** | Choose this file to install Sonora on your Mac. |
 | SHA256SUMS.txt | Optional [download verification](SECURITY.md#verify-the-download). |
 | Source code (zip) or (tar.gz) | GitHub automatically bundles the documentation and screenshots. These archives contain no installer. |
 
@@ -31,7 +33,7 @@ Start your download at `github.com/donrafau/Sonora`. If you are unsure where you
 
 1. Open **Finder**, the smiling face in your Dock.
 2. Select **Downloads** in the sidebar. If your browser saved the file elsewhere, open the browser’s downloads list and choose **Show in Finder**.
-3. Double-click **Sonora-1.6.1-arm64.dmg**. macOS checks the disk image and opens a Finder window. If it does not open, look for **Sonora** under **Locations** in the Finder sidebar.
+3. Double-click **Sonora-1.6.2-arm64.dmg**. macOS checks the disk image and opens a Finder window. If it does not open, look for **Sonora** under **Locations** in the Finder sidebar.
 4. Drag the Sonora icon on the left onto the **Applications** folder on the right. Wait for the copy to finish.
 
    <p align="center"><img src="media/sonora.png" alt="Sonora app icon" width="70">　→　📁 <strong>Applications</strong></p>

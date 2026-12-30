@@ -4,23 +4,27 @@
 
 ## Verify the download
 
-Download [Sonora 1.6.1 (13)](https://github.com/donrafau/Sonora/releases/tag/v1.6.1) from **donrafau/Sonora**. The disk image is `Sonora-1.6.1-arm64.dmg` and is 12,477,659 bytes long.
+Download [Sonora 1.6.2 (15)](https://github.com/donrafau/Sonora/releases/tag/v1.6.2) from **donrafau/Sonora**. The disk image is `Sonora-1.6.2-arm64.dmg` and is 12,379,721 bytes long.
 
 **SHA-256**
 
 ```text
-6f8d6bbb100c10e33edec2fd7d9e0d57e27e2e59c1ae5633adfdc0fa4e39b5ea
+8ad45e273d589359b64daf351f7b582cd9bfb43880540cc035ae780fb78b90d3
 ```
 
 Optional check for a file in your Downloads folder, using Terminal on macOS.
 
 ```sh
-shasum -a 256 "$HOME/Downloads/Sonora-1.6.1-arm64.dmg"
+shasum -a 256 "$HOME/Downloads/Sonora-1.6.2-arm64.dmg"
 ```
 
 Compare all 64 characters. A matching checksum confirms that the file matches the published digest. It does not authenticate the developer or guarantee that the app is safe. If the values differ, do not open it. This release has an ad hoc signature and lacks Apple Developer ID signing and notarization. [Apple’s guidance](https://support.apple.com/en-us/102445) · [Installation](INSTALL.md)
 
+[Verify the 1.7.1 preview](TESTING.md) · [Speak-to-Chat test report](SPEAK-TO-CHAT.md#english)
+
 ## Data on your Mac
+
+- Speak-to-Chat detection runs on the headphones. Sonora reads status changes over Bluetooth. It needs no microphone access to detect this mode.
 
 - Sonora uses Bluetooth to communicate with your paired WH-1000XM6. It does not require an account or send analytics.
 - Your preferences, saved EQ curves, device selections and optional usage counters stay on your Mac. You can turn off saving and reset the counters for a pair in Statistics.
@@ -39,12 +43,16 @@ For a security concern, use GitHub’s private **Report a vulnerability** option
 
 ### Jak sprawdzić pobrany plik
 
-Pobierz [Sonorę 1.6.1 (13)](https://github.com/donrafau/Sonora/releases/tag/v1.6.1) z **donrafau/Sonora**. Plik `Sonora-1.6.1-arm64.dmg` ma 12 477 659 bajtów. Suma SHA-256 jest podana [na górze tej strony](#verify-the-download) oraz w pliku SHA256SUMS.txt przy wydaniu.
+[Sprawdź wersję testową 1.7.1](TESTY.md) · [Raport Speak-to-Chat](SPEAK-TO-CHAT.md#polski)
+
+Głos wykrywają słuchawki. Sonora odczytuje stan Speak-to-Chat przez Bluetooth. Nie potrzebuje do tego dostępu do mikrofonu Maca.
+
+Pobierz [Sonorę 1.6.2 (15)](https://github.com/donrafau/Sonora/releases/tag/v1.6.2) z **donrafau/Sonora**. Plik `Sonora-1.6.2-arm64.dmg` ma 12 379 721 bajtów. Suma SHA-256 jest podana [na górze tej strony](#verify-the-download) oraz w pliku SHA256SUMS.txt przy wydaniu.
 
 Jeśli chcesz sprawdzić plik w folderze Pobrane, uruchom Terminal i wklej poniższe polecenie. To opcjonalne sprawdzenie.
 
 ```sh
-shasum -a 256 "$HOME/Downloads/Sonora-1.6.1-arm64.dmg"
+shasum -a 256 "$HOME/Downloads/Sonora-1.6.2-arm64.dmg"
 ```
 
 Porównaj wszystkie 64 znaki. Jeśli wynik jest inny, nie otwieraj pliku. Identyczny wynik oznacza, że plik odpowiada opublikowanej sumie. Sama suma nie potwierdza tożsamości wydawcy ani bezpieczeństwa aplikacji. Ten program ma lokalny podpis ad hoc. Nie ma podpisu Developer ID ani poświadczenia Apple. [Zalecenia Apple](https://support.apple.com/pl-pl/102445) · [Instalacja](INSTALACJA.md)
@@ -66,9 +74,9 @@ Jeśli problem dotyczy bezpieczeństwa, skorzystaj z prywatnego zgłoszenia **Re
 
 ## Credits
 
-Sonora is an independent project. Sony, WH-1000XM6, DSEE Extreme, Sound Connect, Apple and macOS are names or marks of their respective owners. Product photography via [Spark New Zealand](https://www.spark.co.nz/). Polish Sonora voice prompts were created with Sound using an original AI-generated voice.
+Sonora is an independent project. Sony, WH-1000XM6, DSEE Extreme, Sound Connect, Apple and macOS are names or marks of their respective owners. Mac releases 1.6.2 and 1.7.1 use original headphone illustrations. Product photos in earlier screenshots via [Spark New Zealand](https://www.spark.co.nz/). Polish Sonora voice prompts were created with Sound using an original AI-generated voice.
 
-Niezależna aplikacja dla Sony WH-1000XM6. Nazwy i znaki towarowe należą do ich właścicieli. Zdjęcia produktu pochodzą z katalogu Spark New Zealand. Polski głos Sonory wygenerowano przy użyciu Sound.
+Niezależna aplikacja dla Sony WH-1000XM6. Nazwy i znaki towarowe należą do ich właścicieli. Wydania 1.6.2 i 1.7.1 na Maca zawierają autorskie ilustracje. Zdjęcia produktu na wcześniejszych zrzutach ekranu pochodzą z katalogu Spark New Zealand. Polski głos Sonory wygenerowano przy użyciu Sound.
 
 **Documentation / Dokumentacja** · [Sony EN](https://helpguide.sony.net/mdr/2984/v1/en/) · [Sony PL](https://helpguide.sony.net/mdr/2984/v1/pl/) · [Apple Core Audio](https://developer.apple.com/documentation/coreaudio) · [Apple IOBluetooth](https://developer.apple.com/documentation/iobluetooth)
 
