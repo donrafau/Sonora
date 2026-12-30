@@ -1,6 +1,10 @@
 # Sonora 1.6.1 · Sony WH-1000XM6 on Mac
 
-[English guide](../README.md) · [Instrukcja po polsku](../README.pl.md) · [Download / Pobierz](https://github.com/donrafau/Sonora/releases/tag/v1.6.1)
+These screenshots show an earlier release. Current Mac downloads use original illustrations.
+
+Zrzuty pokazują wcześniejsze wydanie. Obecne instalatory na Maca zawierają autorskie ilustracje.
+
+[English guide](../README.md) · [Instrukcja po polsku](../README.pl.md) · [Download / Pobierz](https://github.com/donrafau/Sonora/releases/tag/v1.6.2)
 
 These screenshots use simulated headphone data. Your Mac, firmware and accessibility settings can change which controls are available.
 
