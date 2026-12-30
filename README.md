@@ -20,7 +20,7 @@
 
 <p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/v1.7.0">Mac preview 1.7.0</a> · <a href="TESTING.md">Testing guide</a> · 1000X THE COLLEXION, WH-1000XM5 &amp; WH-1000XM4 · <a href="TESTY.md">Testy po polsku</a></p>
 
-<p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.2"><strong>Windows 11 x64 preview · 1.1.0-preview.2 ↓</strong></a><br>Test release · unsigned · native Windows and physical headset testing pending</p>
+<p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.3"><strong>Windows 11 x64 preview · 1.1.0-preview.3 ↓</strong></a><br>Test release · unsigned · native Windows and physical headset testing pending</p>
 
 <p align="center">
   Sonora works with <a href="https://github.com/donrafau/Fala"><strong>Fala</strong></a> · <a href="GUIDE.md#fala">Set up both apps</a><br>
@@ -43,7 +43,7 @@ All three new profiles are **experimental**. We checked them with simulations an
 
 ## Roadmap
 
-[Windows 11 x64 · 1.1.0-preview.2](https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.2) is the redesigned separate test release (portable ZIP and installer EXE, changelog, first-run guide, feedback guide, licenses and SHA-256). The new interface includes local headphone photo customization. WH-1000XX, XM5 and XM4 profiles are experimental; all four models including XM6 require physical Windows tests. The app and installer are unsigned. Keep OS protections enabled. Stable macOS 1.6.1 and the Mac 1.7.0 preview are unchanged. Mac instructions below do not apply to Windows.
+[Windows 11 x64 · 1.1.0-preview.3](https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.3) is the latest separate test release (portable ZIP and installer EXE, changelog, first-run guide, feedback guide, licenses and SHA-256). It adds EQ charts and profile confirmation, improved connection cards and tray controls, local voice announcements, optional audio ducking (off by default), and local headphone photo customization. WH-1000XX, XM5 and XM4 profiles are experimental; all four models including XM6 require physical Windows tests. The app and installer are unsigned. Keep OS protections enabled. Stable macOS 1.6.1 and the Mac 1.7.0 preview are unchanged. Mac instructions below do not apply to Windows.
 
 ## Get started
 
