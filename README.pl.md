@@ -18,7 +18,7 @@
 
 <p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/v1.7.0">Mac: wersja testowa 1.7.0</a> · <a href="TESTY.md">Instrukcja testów</a> · 1000X THE COLLEXION, WH-1000XM5 i WH-1000XM4</p>
 
-<p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.2"><strong>Windows 11 x64 · wersja testowa 1.1.0-preview.2 ↓</strong></a><br>Bez podpisu · oczekuje na testy na Windows i fizycznych słuchawkach</p>
+<p align="center"><a href="https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.3"><strong>Windows 11 x64 · wersja testowa 1.1.0-preview.3 ↓</strong></a><br>Bez podpisu · oczekuje na testy na Windows i fizycznych słuchawkach</p>
 
 <p align="center">
   Sonora współpracuje z <a href="https://github.com/donrafau/Fala/blob/main/README.pl.md"><strong>Falą</strong></a> · <a href="PORADNIK.md#fala">Jak połączyć aplikacje</a><br>
@@ -39,7 +39,7 @@ Trzy nowe profile są **eksperymentalne**. Sprawdziliśmy je w symulacji i na po
 
 ## Plany rozwoju
 
-[Windows 11 x64 · 1.1.0-preview.2](https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.2) to osobne wydanie testowe z przeprojektowanym interfejsem (portable ZIP i instalator EXE, changelog, instrukcja pierwszego uruchomienia, formularz feedbacku PL/EN, licencje oraz sumy SHA-256). Nowy wygląd pozwala też dodać lokalne zdjęcie słuchawek. Profile WH-1000XX, XM5 i XM4 są eksperymentalne; wszystkie cztery modele, także XM6, wymagają fizycznych prób na Windows. Aplikacja i instalator nie mają podpisu Authenticode. Nie wyłączaj zabezpieczeń systemowych. Stabilna wersja macOS 1.6.1 i testowa 1.7.0 pozostają bez zmian. Poniższe instrukcje dla Maca nie dotyczą Windows.
+[Windows 11 x64 · 1.1.0-preview.3](https://github.com/donrafau/Sonora/releases/tag/windows-v1.1.0-preview.3) to najnowsze osobne wydanie testowe (portable ZIP i instalator EXE, changelog, instrukcja pierwszego uruchomienia, formularz feedbacku PL/EN, licencje oraz sumy SHA-256). Dodano wykresy korektora i potwierdzanie profili, ulepszone karty połączenia i zasobnik, lokalne komunikaty głosowe, opcjonalne ściszanie dźwięku (domyślnie wyłączone) oraz możliwość lokalnego wyboru zdjęcia słuchawek. Profile WH-1000XX, XM5 i XM4 są eksperymentalne; wszystkie cztery modele, także XM6, wymagają fizycznych prób na Windows. Aplikacja i instalator nie mają podpisu Authenticode. Nie wyłączaj zabezpieczeń systemowych. Stabilna wersja macOS 1.6.1 i testowa 1.7.0 pozostają bez zmian. Poniższe instrukcje dla Maca nie dotyczą Windows.
 
 ## Pierwsze uruchomienie
 
