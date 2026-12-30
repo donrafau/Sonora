@@ -1,7 +1,7 @@
 ---
-name: "Sonora 1.7.0 · Headphone test / Test słuchawek"
+name: "Sonora 1.7.1 · Headphone test / Test słuchawek"
 about: "Share a success, a missing control or a detection problem. Zgłoś udaną próbę, brak opcji lub błąd rozpoznania."
-title: "[1.7.0] "
+title: "[1.7.1] "
 ---
 
 <!--
@@ -15,7 +15,7 @@ Zgłoszenie będzie publiczne. Pomiń numery seryjne, adresy Bluetooth, nazwy os
 - Model shown in Sonora, or no detection / Model w Sonorze albo brak wykrycia
 - Headphone firmware, if known / Wersja oprogramowania słuchawek, jeśli znana
 - macOS version / Wersja macOS
-- Sonora 1.7.0 (14)
+- Sonora 1.7.1 (16)
 
 ### Result / Wynik
 
@@ -27,6 +27,7 @@ Zgłoszenie będzie publiczne. Pomiń numery seryjne, adresy Bluetooth, nazwy os
 - [ ] Missing or unexpected control / Brak opcji lub niewłaściwa opcja
 - [ ] Read-only test / Próba ograniczona do odczytu
 - [ ] Change confirmed on headphones / Zmiana potwierdzona na słuchawkach
+- [ ] Speak-to-Chat started and ended without a Sonora announcement / Speak-to-Chat rozpoczął się i zakończył bez zapowiedzi Sonory
 - [ ] Change failed or did not sync / Zmiana nie zadziałała lub nie została odczytana
 
 ### What did you try and what happened? / Co udało się sprawdzić i z jakim skutkiem?
@@ -37,4 +38,3 @@ Zgłoszenie będzie publiczne. Pomiń numery seryjne, adresy Bluetooth, nazwy os
 
 <!-- Device → Compatibility report → Copy report. Read it first, remove private information, then paste only if you wish.
 Urządzenie → Raport zgodności → Kopiuj raport. Przeczytaj go, usuń prywatne informacje i wklej tylko wtedy, gdy chcesz. -->
-
